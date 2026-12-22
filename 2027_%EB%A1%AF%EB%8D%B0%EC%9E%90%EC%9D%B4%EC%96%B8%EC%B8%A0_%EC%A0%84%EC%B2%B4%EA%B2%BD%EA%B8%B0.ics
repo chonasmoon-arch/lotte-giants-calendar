@@ -1,0 +1,1888 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ChatGPT//2027 Lotte Giants Schedule//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 롯데자이언츠 전체 경기
+BEGIN:VEVENT
+UID:lotte-2027-20270320@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:[원정] 롯데 vs SSG
+LOCATION:인천 SSG랜더스필드(문학)
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 인천 SSG랜더스필드(문학)\n경기 시작 시간 미정(제공 일
+ 정표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경
+ 기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270321@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:[원정] 롯데 vs SSG
+LOCATION:인천 SSG랜더스필드(문학)
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 인천 SSG랜더스필드(문학)\n경기 시작 시간 미정(제공 일
+ 정표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경
+ 기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270323@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:[원정] 롯데 vs 삼성
+LOCATION:대구 삼성라이온즈파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대구 삼성라이온즈파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270324@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:[원정] 롯데 vs 삼성
+LOCATION:대구 삼성라이온즈파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대구 삼성라이온즈파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270325@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:[원정] 롯데 vs 삼성
+LOCATION:대구 삼성라이온즈파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대구 삼성라이온즈파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270326@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[홈] 롯데 vs KT
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270327@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:[홈] 롯데 vs KT
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270328@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:[홈] 롯데 vs KT
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270330@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:[홈] 롯데 vs 한화
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270331@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[홈] 롯데 vs 한화
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270401@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[홈] 롯데 vs 한화
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270402@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:[원정] 롯데 vs KIA
+LOCATION:광주-기아 챔피언스 필드
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 광주-기아 챔피언스 필드\n경기 시작 시간 미정(제공 일
+ 정표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경
+ 기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270403@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:[원정] 롯데 vs KIA
+LOCATION:광주-기아 챔피언스 필드
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 광주-기아 챔피언스 필드\n경기 시작 시간 미정(제공 일
+ 정표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경
+ 기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270404@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:[원정] 롯데 vs KIA
+LOCATION:광주-기아 챔피언스 필드
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 광주-기아 챔피언스 필드\n경기 시작 시간 미정(제공 일
+ 정표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경
+ 기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270406@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:[원정] 롯데 vs LG
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270407@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:[원정] 롯데 vs LG
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270408@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:[원정] 롯데 vs LG
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270409@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:[홈] 롯데 vs 두산
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270410@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:[홈] 롯데 vs 두산
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270411@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:[홈] 롯데 vs 두산
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270413@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:[홈] 롯데 vs 키움
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270414@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:[홈] 롯데 vs 키움
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270415@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:[홈] 롯데 vs 키움
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270416@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:[원정] 롯데 vs NC
+LOCATION:창원NC파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 창원NC파크\n경기 시작 시간 미정(제공 일정표에 시간 없
+ 음). 우천 취소, 편성 변경 및 미편성 경기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270417@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:[원정] 롯데 vs NC
+LOCATION:창원NC파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 창원NC파크\n경기 시작 시간 미정(제공 일정표에 시간 없
+ 음). 우천 취소, 편성 변경 및 미편성 경기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270418@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:[원정] 롯데 vs NC
+LOCATION:창원NC파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 창원NC파크\n경기 시작 시간 미정(제공 일정표에 시간 없
+ 음). 우천 취소, 편성 변경 및 미편성 경기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270420@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:[홈] 롯데 vs SSG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270421@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:[홈] 롯데 vs SSG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270422@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:[홈] 롯데 vs SSG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270423@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:[홈] 롯데 vs LG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270424@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:[홈] 롯데 vs LG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270425@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:[홈] 롯데 vs LG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270427@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:[원정] 롯데 vs 키움
+LOCATION:서울 고척스카이돔
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 고척스카이돔\n경기 시작 시간 미정(제공 일정표에
+  시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270428@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:[원정] 롯데 vs 키움
+LOCATION:서울 고척스카이돔
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 고척스카이돔\n경기 시작 시간 미정(제공 일정표에
+  시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270429@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:[원정] 롯데 vs 키움
+LOCATION:서울 고척스카이돔
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 고척스카이돔\n경기 시작 시간 미정(제공 일정표에
+  시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270430@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[원정] 롯데 vs KT
+LOCATION:수원 KT위즈파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 수원 KT위즈파크\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270501@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:[원정] 롯데 vs KT
+LOCATION:수원 KT위즈파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 수원 KT위즈파크\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270502@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:[원정] 롯데 vs KT
+LOCATION:수원 KT위즈파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 수원 KT위즈파크\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270504@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:[홈] 롯데 vs 삼성
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270505@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:[홈] 롯데 vs 삼성
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270506@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:[홈] 롯데 vs 삼성
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270507@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:[홈] 롯데 vs NC
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270508@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:[홈] 롯데 vs NC
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270509@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:[홈] 롯데 vs NC
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270511@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:[원정] 롯데 vs 한화
+LOCATION:대전 한화생명 볼파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대전 한화생명 볼파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270512@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:[원정] 롯데 vs 한화
+LOCATION:대전 한화생명 볼파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대전 한화생명 볼파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270513@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:[원정] 롯데 vs 한화
+LOCATION:대전 한화생명 볼파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대전 한화생명 볼파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270514@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:[원정] 롯데 vs 두산
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270515@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:[원정] 롯데 vs 두산
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270516@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:[원정] 롯데 vs 두산
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270518@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:[홈] 롯데 vs KIA
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270519@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:[홈] 롯데 vs KIA
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270520@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:[홈] 롯데 vs KIA
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270521@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:[홈] 롯데 vs NC
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270522@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:[홈] 롯데 vs NC
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270523@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:[홈] 롯데 vs NC
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270525@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:[원정] 롯데 vs 한화
+LOCATION:대전 한화생명 볼파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대전 한화생명 볼파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270526@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:[원정] 롯데 vs 한화
+LOCATION:대전 한화생명 볼파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대전 한화생명 볼파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270527@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:[원정] 롯데 vs 한화
+LOCATION:대전 한화생명 볼파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대전 한화생명 볼파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270528@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:[홈] 롯데 vs SSG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270529@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:[홈] 롯데 vs SSG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270530@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:[홈] 롯데 vs SSG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270601@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:[홈] 롯데 vs 두산
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270602@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:[홈] 롯데 vs 두산
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270603@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:[홈] 롯데 vs 두산
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270604@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:[원정] 롯데 vs LG
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270605@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:[원정] 롯데 vs LG
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270606@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:[원정] 롯데 vs LG
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270608@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:[원정] 롯데 vs KT
+LOCATION:수원 KT위즈파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 수원 KT위즈파크\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270609@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:[원정] 롯데 vs KT
+LOCATION:수원 KT위즈파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 수원 KT위즈파크\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270610@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:[원정] 롯데 vs KT
+LOCATION:수원 KT위즈파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 수원 KT위즈파크\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270611@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:[원정] 롯데 vs 키움
+LOCATION:서울 고척스카이돔
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 고척스카이돔\n경기 시작 시간 미정(제공 일정표에
+  시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270612@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:[원정] 롯데 vs 키움
+LOCATION:서울 고척스카이돔
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 고척스카이돔\n경기 시작 시간 미정(제공 일정표에
+  시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270613@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:[원정] 롯데 vs 키움
+LOCATION:서울 고척스카이돔
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 고척스카이돔\n경기 시작 시간 미정(제공 일정표에
+  시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270615@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:[홈] 롯데 vs 한화
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270616@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:[홈] 롯데 vs 한화
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270617@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:[홈] 롯데 vs 한화
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270618@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:[홈] 롯데 vs 삼성
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270619@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:[홈] 롯데 vs 삼성
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270620@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:[홈] 롯데 vs 삼성
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270622@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:[원정] 롯데 vs KIA
+LOCATION:광주-기아 챔피언스 필드
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 광주-기아 챔피언스 필드\n경기 시작 시간 미정(제공 일
+ 정표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경
+ 기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270623@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:[원정] 롯데 vs KIA
+LOCATION:광주-기아 챔피언스 필드
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 광주-기아 챔피언스 필드\n경기 시작 시간 미정(제공 일
+ 정표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경
+ 기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270624@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:[원정] 롯데 vs KIA
+LOCATION:광주-기아 챔피언스 필드
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 광주-기아 챔피언스 필드\n경기 시작 시간 미정(제공 일
+ 정표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경
+ 기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270625@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:[홈] 롯데 vs 키움
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270626@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:[홈] 롯데 vs 키움
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270627@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:[홈] 롯데 vs 키움
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270629@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:[홈] 롯데 vs LG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270630@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:[홈] 롯데 vs LG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270701@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:[홈] 롯데 vs LG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270708@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:[원정] 롯데 vs SSG
+LOCATION:인천 SSG랜더스필드(문학)
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 인천 SSG랜더스필드(문학)\n경기 시작 시간 미정(제공 일
+ 정표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경
+ 기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270709@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:[원정] 롯데 vs SSG
+LOCATION:인천 SSG랜더스필드(문학)
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 인천 SSG랜더스필드(문학)\n경기 시작 시간 미정(제공 일
+ 정표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경
+ 기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270710@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:[원정] 롯데 vs SSG
+LOCATION:인천 SSG랜더스필드(문학)
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 인천 SSG랜더스필드(문학)\n경기 시작 시간 미정(제공 일
+ 정표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경
+ 기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270711@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:[원정] 롯데 vs SSG
+LOCATION:인천 SSG랜더스필드(문학)
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 인천 SSG랜더스필드(문학)\n경기 시작 시간 미정(제공 일
+ 정표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경
+ 기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270713@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:[원정] 롯데 vs 두산
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270714@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:[원정] 롯데 vs 두산
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270715@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:[원정] 롯데 vs 두산
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270716@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:[홈] 롯데 vs KT
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270717@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:[홈] 롯데 vs KT
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270718@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:[홈] 롯데 vs KT
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270720@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:[홈] 롯데 vs KIA
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270721@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:[홈] 롯데 vs KIA
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270722@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:[홈] 롯데 vs KIA
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270723@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:[원정] 롯데 vs 삼성
+LOCATION:대구 삼성라이온즈파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대구 삼성라이온즈파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270724@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:[원정] 롯데 vs 삼성
+LOCATION:대구 삼성라이온즈파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대구 삼성라이온즈파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270725@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:[원정] 롯데 vs 삼성
+LOCATION:대구 삼성라이온즈파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대구 삼성라이온즈파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270727@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:[원정] 롯데 vs NC
+LOCATION:창원NC파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 창원NC파크\n경기 시작 시간 미정(제공 일정표에 시간 없
+ 음). 우천 취소, 편성 변경 및 미편성 경기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270728@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:[원정] 롯데 vs NC
+LOCATION:창원NC파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 창원NC파크\n경기 시작 시간 미정(제공 일정표에 시간 없
+ 음). 우천 취소, 편성 변경 및 미편성 경기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270729@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:[원정] 롯데 vs NC
+LOCATION:창원NC파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 창원NC파크\n경기 시작 시간 미정(제공 일정표에 시간 없
+ 음). 우천 취소, 편성 변경 및 미편성 경기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270730@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:[홈] 롯데 vs KT
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270731@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:[홈] 롯데 vs KT
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270801@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:[홈] 롯데 vs KT
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270803@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:[원정] 롯데 vs 한화
+LOCATION:대전 한화생명 볼파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대전 한화생명 볼파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270804@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:[원정] 롯데 vs 한화
+LOCATION:대전 한화생명 볼파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대전 한화생명 볼파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270805@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:[원정] 롯데 vs 한화
+LOCATION:대전 한화생명 볼파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 대전 한화생명 볼파크\n경기 시작 시간 미정(제공 일정
+ 표에 시간 없음). 우천 취소, 편성 변경 및 미편성 경기
+ 는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270806@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:[홈] 롯데 vs 두산
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270807@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:[홈] 롯데 vs 두산
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270808@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:[홈] 롯데 vs 두산
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270810@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:[원정] 롯데 vs 키움
+LOCATION:서울 고척스카이돔
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 고척스카이돔\n경기 시작 시간 미정(제공 일정표에
+  시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270811@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:[원정] 롯데 vs 키움
+LOCATION:서울 고척스카이돔
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 고척스카이돔\n경기 시작 시간 미정(제공 일정표에
+  시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270812@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:[원정] 롯데 vs 키움
+LOCATION:서울 고척스카이돔
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 고척스카이돔\n경기 시작 시간 미정(제공 일정표에
+  시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270813@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:[원정] 롯데 vs LG
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270814@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:[원정] 롯데 vs LG
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270815@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:[원정] 롯데 vs LG
+LOCATION:서울 잠실야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 서울 잠실야구장\n경기 시작 시간 미정(제공 일정표에 
+ 시간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별
+ 도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270817@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:[홈] 롯데 vs SSG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270818@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:[홈] 롯데 vs SSG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270819@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:[홈] 롯데 vs SSG
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270820@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:[원정] 롯데 vs NC
+LOCATION:창원NC파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 창원NC파크\n경기 시작 시간 미정(제공 일정표에 시간 없
+ 음). 우천 취소, 편성 변경 및 미편성 경기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270821@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:[원정] 롯데 vs NC
+LOCATION:창원NC파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 창원NC파크\n경기 시작 시간 미정(제공 일정표에 시간 없
+ 음). 우천 취소, 편성 변경 및 미편성 경기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270822@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:[원정] 롯데 vs NC
+LOCATION:창원NC파크
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 원정\n경기장: 
+ 창원NC파크\n경기 시작 시간 미정(제공 일정표에 시간 없
+ 음). 우천 취소, 편성 변경 및 미편성 경기는 별도 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:원정
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270824@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:[홈] 롯데 vs KIA
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270825@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:[홈] 롯데 vs KIA
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270826@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:[홈] 롯데 vs KIA
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270827@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:[홈] 롯데 vs 삼성
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270828@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:[홈] 롯데 vs 삼성
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+BEGIN:VEVENT
+UID:lotte-2027-20270829@calendar.local
+DTSTAMP:20261218T042700Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:[홈] 롯데 vs 삼성
+LOCATION:부산 사직야구장
+DESCRIPTION:2027 KBO 정규시즌 경기\n홈/원정: 홈\n경기장: 부
+ 산 사직야구장\n경기 시작 시간 미정(제공 일정표에 시
+ 간 없음). 우천 취소, 편성 변경 및 미편성 경기는 별도 
+ 확인.
+TRANSP:TRANSPARENT
+CATEGORIES:홈
+END:VEVENT
+END:VCALENDAR
